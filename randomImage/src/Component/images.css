@@ -1,0 +1,48 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body{
+  background-color: bisque;
+}
+.main{
+  height: 650px;
+  width: 600px;
+  background-color: aliceblue;
+  border: 2px solid gray;
+  border-radius: 12px;
+  margin: 120px auto;
+}
+h1{
+  text-align: center;
+  margin-top: 19px;
+}
+button{
+  height: 40px;
+  width: 200px;
+  color: white;
+  background-color: red;
+  font-size: 16px;
+  font-weight: bolder;
+  border: none;
+  border-radius: 7px;
+  margin-top: 22px;
+  margin-left: 200px;
+  cursor: pointer;
+  text-transform: capitalize;
+}
+button:active{
+  width: 250px;
+  margin-left: 175px;
+  background-color: rgb(79, 165, 239);
+  color: black;
+  font-size: 20px;
+}
+img{
+  height: 400px;
+  width: 400px;
+  margin-left: 100px;
+  margin-top: 20px;
+  border-radius: 12px;
+}
